@@ -1,0 +1,139 @@
+2026-05-06 23:31:18 URL:http://localhost:54332/ [10168/10168] -> "localhost:54332/index.html.tmp.tmp" [1]
+http://localhost:54332/robots.txt:
+2026-05-06 23:31:18 ERROR 404: File not found.
+2026-05-06 23:31:18 URL: http://localhost:54332/image/bg.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/main.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/gametitle.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/copy.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/gamen01.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/gamen02.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/gamen03.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/gamemode.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/illust.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/charatype.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/index.html [3650/3650] -> "localhost:54332/waza/index.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/image/btn_waza.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/common_img/butt_capcom_home_clear.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/common_img/cls.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/common_img/butt_capcom_game_clear.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/image/capcom-s.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/index.html [10168/10168] -> "localhost:54332/index.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza01.html [520/520] -> "localhost:54332/waza/waza01.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/jedah.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza02.html [520/520] -> "localhost:54332/waza/waza02.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/bulleta.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza03.html [520/520] -> "localhost:54332/waza/waza03.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/q-bee.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza04.html [519/519] -> "localhost:54332/waza/waza04.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/lilith.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza05.html [520/520] -> "localhost:54332/waza/waza05.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/demitri.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza06.html [520/520] -> "localhost:54332/waza/waza06.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/morrigan.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza07.html [520/520] -> "localhost:54332/waza/waza07.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/anakaris.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza08.html [520/520] -> "localhost:54332/waza/waza08.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/victor.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza09.html [520/520] -> "localhost:54332/waza/waza09.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/zabel.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza10.html [520/520] -> "localhost:54332/waza/waza10.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/lei-lei.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza11.html [520/520] -> "localhost:54332/waza/waza11.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/gallon.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza12.html [520/520] -> "localhost:54332/waza/waza12.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/felicia.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza13.html [520/520] -> "localhost:54332/waza/waza13.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/aulbath.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza14.html [520/520] -> "localhost:54332/waza/waza14.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/sasquatch.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza15.html [520/520] -> "localhost:54332/waza/waza15.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/bishamon.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza16.html [520/520] -> "localhost:54332/waza/waza16.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/donovan.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza17.html [520/520] -> "localhost:54332/waza/waza17.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/pyron.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza18.html [520/520] -> "localhost:54332/waza/waza18.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/phobos.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL:http://localhost:54332/waza/waza19.html [520/520] -> "localhost:54332/waza/waza19.html.tmp.tmp" [1]
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/bishamon2.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/img/back.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza_bg2.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza01.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza02.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza03.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza04.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza05.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza06.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza07.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza08.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza09.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza10.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza11.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza12.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza13.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza14.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza15.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza16.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza17.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza18.gif 200 OK
+unlink: No such file or directory
+2026-05-06 23:31:18 URL: http://localhost:54332/waza/img/waza19.gif 200 OK
+unlink: No such file or directory
+Found no broken links.
+
+FINISHED --2026-05-06 23:31:18--
+Total wall clock time: 0.04s
+Downloaded: 22 files, 33K in 0s (923 MB/s)

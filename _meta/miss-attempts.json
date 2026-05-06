@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "entries": {
+    "newproducts/consumer/image/gametitle.gif": {
+      "first": "2026-05-06T21:28:53Z",
+      "last": "2026-05-06T21:28:53Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "newproducts/consumer/image/main.gif": {
+      "first": "2026-05-06T21:29:10Z",
+      "last": "2026-05-06T21:29:10Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "newproducts/consumer/img/back.gif": {
+      "first": "2026-05-06T21:29:35Z",
+      "last": "2026-05-06T21:29:35Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    },
+    "newproducts/consumer/index.html": {
+      "first": "2026-05-06T21:29:36Z",
+      "last": "2026-05-06T21:29:36Z",
+      "n_attempts": 1,
+      "last_status": "transient",
+      "kind": "outscope"
+    }
+  }
+}

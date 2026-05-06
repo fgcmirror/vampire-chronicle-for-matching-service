@@ -1,0 +1,40 @@
+{
+  "slug": "vampire-chronicle-for-matching-service",
+  "title": "Vampire Chronicle for Matching Service",
+  "category": "official-game",
+  "original_url": "http://www.capcom.co.jp/newproducts/consumer/chronicle/index.html",
+  "original_host": "www.capcom.co.jp",
+  "original_scope": "/newproducts/consumer/chronicle/",
+  "capture_mode": "wayback",
+  "primary_snapshot": "20120314022838",
+  "primary_snapshot_url": "https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/index.html",
+  "live_fetched_at": null,
+  "complementary_snapshots": [
+    {
+      "ts": "20120314022838",
+      "asset": "common_img/butt_capcom_game_clear.gif"
+    },
+    {
+      "ts": "20120314022838",
+      "asset": "common_img/butt_capcom_home_clear.gif"
+    },
+    {
+      "ts": "20120314022838",
+      "asset": "common_img/cls.gif"
+    },
+    {
+      "ts": "20120314022838",
+      "asset": "newproducts/consumer/image/bg.gif"
+    }
+  ],
+  "missing_assets": [
+    "newproducts/consumer/image/gametitle.gif",
+    "newproducts/consumer/image/main.gif",
+    "newproducts/consumer/img/back.gif",
+    "newproducts/consumer/index.html"
+  ],
+  "captured_at": "2026-05-06T21:25:38.691834Z",
+  "tool": "wget",
+  "scope_notes": "",
+  "notes": ""
+}

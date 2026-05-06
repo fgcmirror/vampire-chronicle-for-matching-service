@@ -1,0 +1,238 @@
+--2026-05-06 23:25:09--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/index.html
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 8882 (8.7K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/index.html’
+
+     0K ........                                              100%  770M=0s
+
+2026-05-06 23:25:10 (770 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/index.html’ saved [8882/8882]
+
+--2026-05-06 23:25:11--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/bg.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162408id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/bg.gif [following]
+--2026-05-06 23:25:12--  https://web.archive.org/web/20120314162408id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/bg.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 22820 (22K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/bg.gif’
+
+     0K .......... .......... ..                              100% 74.8M=0s
+
+2026-05-06 23:25:12 (74.8 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/bg.gif’ saved [22820/22820]
+
+--2026-05-06 23:25:13--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/main.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162229id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/main.gif [following]
+--2026-05-06 23:25:13--  https://web.archive.org/web/20120314162229id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/main.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 31935 (31K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/main.gif’
+
+     0K .......... .......... .......... .                    100% 8.49M=0.004s
+
+2026-05-06 23:25:14 (8.49 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/main.gif’ saved [31935/31935]
+
+--2026-05-06 23:25:14--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gametitle.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162558id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gametitle.gif [following]
+--2026-05-06 23:25:15--  https://web.archive.org/web/20120314162558id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gametitle.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7703 (7.5K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gametitle.gif’
+
+     0K .......                                               100% 1.43G=0s
+
+2026-05-06 23:25:15 (1.43 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gametitle.gif’ saved [7703/7703]
+
+--2026-05-06 23:25:16--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/copy.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162225id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/copy.gif [following]
+--2026-05-06 23:25:17--  https://web.archive.org/web/20120314162225id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/copy.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 3629 (3.5K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/copy.gif’
+
+     0K ...                                                   100% 96.1M=0s
+
+2026-05-06 23:25:17 (96.1 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/copy.gif’ saved [3629/3629]
+
+--2026-05-06 23:25:18--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162431id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen01.gif [following]
+--2026-05-06 23:25:19--  https://web.archive.org/web/20120314162431id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12403 (12K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen01.gif’
+
+     0K .......... ..                                         100% 1.65G=0s
+
+2026-05-06 23:25:19 (1.65 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen01.gif’ saved [12403/12403]
+
+--2026-05-06 23:25:20--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162336id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen02.gif [following]
+--2026-05-06 23:25:20--  https://web.archive.org/web/20120314162336id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12752 (12K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen02.gif’
+
+     0K .......... ..                                         100% 1.98G=0s
+
+2026-05-06 23:25:21 (1.98 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen02.gif’ saved [12752/12752]
+
+--2026-05-06 23:25:21--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen03.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162212id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen03.gif [following]
+--2026-05-06 23:25:22--  https://web.archive.org/web/20120314162212id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen03.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12375 (12K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen03.gif’
+
+     0K .......... ..                                         100% 3.84G=0s
+
+2026-05-06 23:25:23 (3.84 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gamen03.gif’ saved [12375/12375]
+
+--2026-05-06 23:25:23--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamemode.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162259id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamemode.gif [following]
+--2026-05-06 23:25:24--  https://web.archive.org/web/20120314162259id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/gamemode.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2375 (2.3K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gamemode.gif’
+
+     0K ..                                                    100%  283M=0s
+
+2026-05-06 23:25:24 (283 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/gamemode.gif’ saved [2375/2375]
+
+--2026-05-06 23:25:25--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/illust.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314165307id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/illust.gif [following]
+--2026-05-06 23:25:26--  https://web.archive.org/web/20120314165307id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/illust.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 23183 (23K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/illust.gif’
+
+     0K .......... .......... ..                              100% 86.4M=0s
+
+2026-05-06 23:25:26 (86.4 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/illust.gif’ saved [23183/23183]
+
+--2026-05-06 23:25:27--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/charatype.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162316id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/charatype.gif [following]
+--2026-05-06 23:25:28--  https://web.archive.org/web/20120314162316id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/charatype.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2548 (2.5K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/charatype.gif’
+
+     0K ..                                                    100%  810M=0s
+
+2026-05-06 23:25:28 (810 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/charatype.gif’ saved [2548/2548]
+
+--2026-05-06 23:25:28--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/waza/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314022842id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/waza/index.html [following]
+--2026-05-06 23:25:29--  https://web.archive.org/web/20120314022842id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/waza/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 3537 (3.5K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/waza/index.html’
+
+     0K ...                                                   100%  422M=0s
+
+2026-05-06 23:25:30 (422 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/waza/index.html’ saved [3537/3537]
+
+--2026-05-06 23:25:30--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/btn_waza.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162328id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/btn_waza.gif [following]
+--2026-05-06 23:25:31--  https://web.archive.org/web/20120314162328id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/btn_waza.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1166 (1.1K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/btn_waza.gif’
+
+     0K .                                                     100%  556M=0s
+
+2026-05-06 23:25:31 (556 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/btn_waza.gif’ saved [1166/1166]
+
+--2026-05-06 23:25:32--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/common_img/butt_capcom_home_clear.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120207180009id_/http://www.capcom.co.jp/common_img/butt_capcom_home_clear.gif [following]
+--2026-05-06 23:25:33--  https://web.archive.org/web/20120207180009id_/http://www.capcom.co.jp/common_img/butt_capcom_home_clear.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1204 (1.2K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/common_img/butt_capcom_home_clear.gif’
+
+     0K .                                                     100%  383M=0s
+
+2026-05-06 23:25:33 (383 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/common_img/butt_capcom_home_clear.gif’ saved [1204/1204]
+
+--2026-05-06 23:25:33--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/common_img/cls.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120204090530id_/http://www.capcom.co.jp/common_img/cls.gif [following]
+--2026-05-06 23:25:34--  https://web.archive.org/web/20120204090530id_/http://www.capcom.co.jp/common_img/cls.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 49 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/common_img/cls.gif’
+
+     0K                                                       100% 4.67M=0s
+
+2026-05-06 23:25:34 (4.67 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/common_img/cls.gif’ saved [49/49]
+
+--2026-05-06 23:25:35--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/common_img/butt_capcom_game_clear.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120304020423id_/http://www.capcom.co.jp/common_img/butt_capcom_game_clear.gif [following]
+--2026-05-06 23:25:36--  https://web.archive.org/web/20120304020423id_/http://www.capcom.co.jp/common_img/butt_capcom_game_clear.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1021 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/common_img/butt_capcom_game_clear.gif’
+
+     0K                                                       100%  325M=0s
+
+2026-05-06 23:25:36 (325 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/common_img/butt_capcom_game_clear.gif’ saved [1021/1021]
+
+--2026-05-06 23:25:37--  https://web.archive.org/web/20120314022838id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/capcom-s.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20120314162251id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/capcom-s.gif [following]
+--2026-05-06 23:25:38--  https://web.archive.org/web/20120314162251id_/http://www.capcom.co.jp/newproducts/consumer/chronicle/image/capcom-s.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1109 (1.1K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/capcom-s.gif’
+
+     0K .                                                     100%  353M=0s
+
+2026-05-06 23:25:38 (353 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/vampire-chronicle-for-matching-service/.cache/wget/web.archive.org/web/20120314022838id_/http:/www.capcom.co.jp/newproducts/consumer/chronicle/image/capcom-s.gif’ saved [1109/1109]
+
+FINISHED --2026-05-06 23:25:38--
+Total wall clock time: 29s
+Downloaded: 17 files, 145K in 0.004s (33.4 MB/s)
